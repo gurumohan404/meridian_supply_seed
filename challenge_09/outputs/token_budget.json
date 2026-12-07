@@ -1,0 +1,12 @@
+{
+  "limit": 30000,
+  "used": 31493,
+  "cached_tokens": 6936,
+  "by_command": {
+    "done_mem": 1715,
+    "stretch_mem": 3409,
+    "break_cleanup": 8130,
+    "break_catalog": 6962,
+    "break_kill25": 11277
+  }
+}

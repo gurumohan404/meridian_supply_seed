@@ -1,0 +1,34 @@
+[
+  {
+    "email_file": "email_03.eml",
+    "customer": "Lakefront Packaging",
+    "order_id": "MS-10501",
+    "intent": "complaint",
+    "secondary_intents": ["return", "status"],
+    "line_item_count": 1
+  },
+  {
+    "email_file": "email_06.eml",
+    "customer": "Beacon Building Systems",
+    "order_id": "MS-10611",
+    "intent": "status",
+    "secondary_intents": ["order"],
+    "line_item_count": 2
+  },
+  {
+    "email_file": "email_16.eml",
+    "customer": "Granite Ridge Fabrication",
+    "order_id": null,
+    "intent": "return",
+    "secondary_intents": [],
+    "line_item_count": 1
+  },
+  {
+    "email_file": "email_20.eml",
+    "customer": "Atlas Mechanical Services",
+    "order_id": "MS-10987",
+    "intent": "other",
+    "secondary_intents": [],
+    "line_item_count": 0
+  }
+]

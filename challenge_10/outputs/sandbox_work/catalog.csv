@@ -1,0 +1,201 @@
+sku,name,category,unit_price,stock,specs
+MS-VLV-0200,DeltaCore DN50 NBR Ball Valve,Valves,1181.53,159,Size: DN50; Material: NBR; Pressure/rating: 150 psi; Connection: DIN flange; Temperature: -40 to 200 C
+MS-VLV-0201,Meridian Select 2 in NBR Gate Valve,Valves,1174.72,305,Size: 2 in; Material: NBR; Pressure/rating: Class 300; Connection: ANSI flange; Temperature: up to 250 C
+MS-VLV-0202,Northline Industrial 3 in 316 stainless steel Check Valve,Valves,1270.43,391,Size: 3 in; Material: 316 stainless steel; Pressure/rating: 150 psi; Connection: BSP; Temperature: 0 to 180 C
+MS-VLV-0203,Meridian Select 1/2 in 316 stainless steel Globe Valve,Valves,605.86,123,Size: 1/2 in; Material: 316 stainless steel; Pressure/rating: Class 300; Connection: socket weld; Temperature: -40 to 200 C
+MS-VLV-0204,Westbridge DN25 EPDM Butterfly Valve,Valves,977.66,143,Size: DN25; Material: EPDM; Pressure/rating: 10 bar; Connection: BSP; Temperature: up to 250 C
+MS-VLV-0205,ApexFlow DN50 aluminium Ball Valve,Valves,1263.18,224,Size: DN50; Material: aluminium; Pressure/rating: 10 bar; Connection: BSP; Temperature: -40 to 200 C
+MS-VLV-0206,ApexFlow 3/4 in 316 stainless steel Gate Valve,Valves,362.0,183,Size: 3/4 in; Material: 316 stainless steel; Pressure/rating: 16 bar; Connection: socket weld; Temperature: up to 250 C
+MS-VLV-0207,ApexFlow 3/4 in 316 stainless steel Check Valve,Valves,474.8,326,Size: 3/4 in; Material: 316 stainless steel; Pressure/rating: 10 bar; Connection: NPT; Temperature: up to 250 C
+MS-VLV-0208,Westbridge 1-1/2 in brass Globe Valve,Valves,158.58,353,Size: 1-1/2 in; Material: brass; Pressure/rating: 600 psi; Connection: ANSI flange; Temperature: -40 to 200 C
+MS-VLV-0209,Ironclad Works 1 in aluminium Butterfly Valve,Valves,1558.44,252,Size: 1 in; Material: aluminium; Pressure/rating: Class 300; Connection: NPT; Temperature: -40 to 200 C
+MS-VLV-0210,DeltaCore DN80 aluminium Ball Valve,Valves,1178.48,266,Size: DN80; Material: aluminium; Pressure/rating: 16 bar; Connection: socket weld; Temperature: up to 250 C
+MS-VLV-0211,ApexFlow DN25 PTFE Gate Valve,Valves,1532.48,62,Size: DN25; Material: PTFE; Pressure/rating: Class 150; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-VLV-0212,ApexFlow DN50 NBR Check Valve,Valves,1677.91,385,Size: DN50; Material: NBR; Pressure/rating: 600 psi; Connection: BSP; Temperature: up to 250 C
+MS-VLV-0213,ApexFlow 4 in EPDM Globe Valve,Valves,1264.56,23,Size: 4 in; Material: EPDM; Pressure/rating: 600 psi; Connection: socket weld; Temperature: 0 to 180 C
+MS-VLV-0214,Ironclad Works 3 in ductile iron Butterfly Valve,Valves,1770.73,42,Size: 3 in; Material: ductile iron; Pressure/rating: PN16; Connection: DIN flange; Temperature: -20 to 120 C
+MS-VLV-0215,ApexFlow 3/4 in 304 stainless steel Ball Valve,Valves,1458.79,232,Size: 3/4 in; Material: 304 stainless steel; Pressure/rating: Class 150; Connection: BSP; Temperature: -20 to 120 C
+MS-VLV-0216,ApexFlow DN80 aluminium Gate Valve,Valves,962.48,89,Size: DN80; Material: aluminium; Pressure/rating: 150 psi; Connection: DIN flange; Temperature: -20 to 120 C
+MS-VLV-0217,ApexFlow 1 in 304 stainless steel Check Valve,Valves,1106.92,405,Size: 1 in; Material: 304 stainless steel; Pressure/rating: Class 150; Connection: DIN flange; Temperature: -40 to 200 C
+MS-VLV-0218,DeltaCore 4 in NBR Globe Valve,Valves,886.01,130,Size: 4 in; Material: NBR; Pressure/rating: 16 bar; Connection: BSP; Temperature: -40 to 200 C
+MS-VLV-0219,ApexFlow 2 in NBR Butterfly Valve,Valves,1375.12,215,Size: 2 in; Material: NBR; Pressure/rating: 150 psi; Connection: ANSI flange; Temperature: up to 250 C
+MS-PMP-0220,Westbridge 1 in NBR Centrifugal Pump,Pumps,375.44,41,Size: 1 in; Material: NBR; Pressure/rating: 10 bar; Connection: ANSI flange; Temperature: up to 250 C
+MS-PMP-0221,ApexFlow 1/2 in carbon steel Diaphragm Pump,Pumps,1567.02,409,Size: 1/2 in; Material: carbon steel; Pressure/rating: 16 bar; Connection: socket weld; Temperature: up to 250 C
+MS-PMP-0222,ApexFlow 1 in carbon steel Transfer Pump,Pumps,526.14,195,Size: 1 in; Material: carbon steel; Pressure/rating: 300 psi; Connection: DIN flange; Temperature: -20 to 120 C
+MS-PMP-0223,ApexFlow DN25 316 stainless steel Submersible Pump,Pumps,666.99,66,Size: DN25; Material: 316 stainless steel; Pressure/rating: 16 bar; Connection: NPT; Temperature: -40 to 200 C
+MS-PMP-0224,Meridian Select DN50 brass Centrifugal Pump,Pumps,1613.05,161,Size: DN50; Material: brass; Pressure/rating: 16 bar; Connection: ANSI flange; Temperature: up to 250 C
+MS-PMP-0225,DeltaCore 4 in 304 stainless steel Diaphragm Pump,Pumps,1040.53,199,Size: 4 in; Material: 304 stainless steel; Pressure/rating: 300 psi; Connection: socket weld; Temperature: up to 250 C
+MS-PMP-0226,Northline Industrial 1-1/2 in 304 stainless steel Transfer Pump,Pumps,1551.66,125,Size: 1-1/2 in; Material: 304 stainless steel; Pressure/rating: Class 300; Connection: ANSI flange; Temperature: -40 to 200 C
+MS-PMP-0227,ApexFlow 2 in aluminium Submersible Pump,Pumps,869.59,417,Size: 2 in; Material: aluminium; Pressure/rating: 16 bar; Connection: NPT; Temperature: 0 to 180 C
+MS-PMP-0228,DeltaCore DN50 brass Centrifugal Pump,Pumps,25.57,222,Size: DN50; Material: brass; Pressure/rating: 16 bar; Connection: ANSI flange; Temperature: -40 to 200 C
+MS-PMP-0229,DeltaCore 3 in 304 stainless steel Diaphragm Pump,Pumps,1549.3,22,Size: 3 in; Material: 304 stainless steel; Pressure/rating: 10 bar; Connection: socket weld; Temperature: -20 to 120 C
+MS-PMP-0230,Westbridge 2 in brass Transfer Pump,Pumps,298.55,284,Size: 2 in; Material: brass; Pressure/rating: 10 bar; Connection: ANSI flange; Temperature: -20 to 120 C
+MS-PMP-0231,Westbridge 1 in brass Submersible Pump,Pumps,474.22,267,Size: 1 in; Material: brass; Pressure/rating: 600 psi; Connection: BSP; Temperature: -40 to 200 C
+MS-PMP-0232,Westbridge DN25 ductile iron Centrifugal Pump,Pumps,1187.03,391,Size: DN25; Material: ductile iron; Pressure/rating: 600 psi; Connection: NPT; Temperature: 0 to 180 C
+MS-PMP-0233,DeltaCore 1 in NBR Diaphragm Pump,Pumps,760.52,366,Size: 1 in; Material: NBR; Pressure/rating: 300 psi; Connection: socket weld; Temperature: -40 to 200 C
+MS-PMP-0234,Ironclad Works DN80 EPDM Transfer Pump,Pumps,118.19,216,Size: DN80; Material: EPDM; Pressure/rating: 150 psi; Connection: BSP; Temperature: -20 to 120 C
+MS-PMP-0235,Ironclad Works DN25 ductile iron Submersible Pump,Pumps,1669.13,191,Size: DN25; Material: ductile iron; Pressure/rating: 300 psi; Connection: BSP; Temperature: 0 to 180 C
+MS-PMP-0236,Ironclad Works DN80 304 stainless steel Centrifugal Pump,Pumps,1498.91,85,Size: DN80; Material: 304 stainless steel; Pressure/rating: 300 psi; Connection: NPT; Temperature: 0 to 180 C
+MS-PMP-0237,Westbridge 1-1/2 in brass Diaphragm Pump,Pumps,813.02,191,Size: 1-1/2 in; Material: brass; Pressure/rating: 150 psi; Connection: socket weld; Temperature: -40 to 200 C
+MS-PMP-0238,DeltaCore 1/2 in PTFE Transfer Pump,Pumps,18.95,50,Size: 1/2 in; Material: PTFE; Pressure/rating: 10 bar; Connection: socket weld; Temperature: -40 to 200 C
+MS-PMP-0239,Meridian Select 3 in EPDM Submersible Pump,Pumps,1559.43,114,Size: 3 in; Material: EPDM; Pressure/rating: Class 300; Connection: NPT; Temperature: 0 to 180 C
+MS-FIT-0240,Westbridge 4 in ductile iron Elbow,Pipe Fittings,874.34,383,Size: 4 in; Material: ductile iron; Pressure/rating: Class 150; Connection: DIN flange; Temperature: up to 250 C
+MS-FIT-0241,Ironclad Works 3/4 in PTFE Tee Fitting,Pipe Fittings,1554.76,361,Size: 3/4 in; Material: PTFE; Pressure/rating: 150 psi; Connection: BSP; Temperature: -40 to 200 C
+MS-FIT-0242,Ironclad Works 1-1/2 in PTFE Reducer,Pipe Fittings,1489.99,250,Size: 1-1/2 in; Material: PTFE; Pressure/rating: Class 300; Connection: socket weld; Temperature: -40 to 200 C
+MS-FIT-0243,Meridian Select 1-1/2 in ductile iron Union,Pipe Fittings,1572.51,333,Size: 1-1/2 in; Material: ductile iron; Pressure/rating: 10 bar; Connection: socket weld; Temperature: -40 to 200 C
+MS-FIT-0244,Ironclad Works 4 in carbon steel Flange,Pipe Fittings,176.79,184,Size: 4 in; Material: carbon steel; Pressure/rating: 16 bar; Connection: DIN flange; Temperature: 0 to 180 C
+MS-FIT-0245,Northline Industrial 4 in carbon steel Elbow,Pipe Fittings,1443.82,137,Size: 4 in; Material: carbon steel; Pressure/rating: PN16; Connection: DIN flange; Temperature: -40 to 200 C
+MS-FIT-0246,Northline Industrial 1 in aluminium Tee Fitting,Pipe Fittings,1204.71,19,Size: 1 in; Material: aluminium; Pressure/rating: 600 psi; Connection: ANSI flange; Temperature: up to 250 C
+MS-FIT-0247,DeltaCore 4 in 316 stainless steel Reducer,Pipe Fittings,1602.05,48,Size: 4 in; Material: 316 stainless steel; Pressure/rating: 600 psi; Connection: NPT; Temperature: -40 to 200 C
+MS-FIT-0248,DeltaCore DN25 carbon steel Union,Pipe Fittings,77.79,30,Size: DN25; Material: carbon steel; Pressure/rating: 150 psi; Connection: DIN flange; Temperature: -40 to 200 C
+MS-FIT-0249,Meridian Select DN50 304 stainless steel Flange,Pipe Fittings,1143.85,78,Size: DN50; Material: 304 stainless steel; Pressure/rating: 150 psi; Connection: socket weld; Temperature: -20 to 120 C
+MS-FIT-0250,Meridian Select 4 in carbon steel Elbow,Pipe Fittings,1615.97,21,Size: 4 in; Material: carbon steel; Pressure/rating: Class 300; Connection: socket weld; Temperature: -20 to 120 C
+MS-FIT-0251,Westbridge 2 in carbon steel Tee Fitting,Pipe Fittings,196.44,42,Size: 2 in; Material: carbon steel; Pressure/rating: 16 bar; Connection: NPT; Temperature: up to 250 C
+MS-FIT-0252,Meridian Select 2 in 316 stainless steel Reducer,Pipe Fittings,1073.18,412,Size: 2 in; Material: 316 stainless steel; Pressure/rating: Class 150; Connection: DIN flange; Temperature: -40 to 200 C
+MS-FIT-0253,Ironclad Works 3/4 in NBR Union,Pipe Fittings,1606.27,343,Size: 3/4 in; Material: NBR; Pressure/rating: 16 bar; Connection: NPT; Temperature: -40 to 200 C
+MS-FIT-0254,Westbridge 3 in EPDM Flange,Pipe Fittings,1550.91,271,Size: 3 in; Material: EPDM; Pressure/rating: Class 150; Connection: socket weld; Temperature: -20 to 120 C
+MS-FIT-0255,Ironclad Works 4 in NBR Elbow,Pipe Fittings,326.13,144,Size: 4 in; Material: NBR; Pressure/rating: 600 psi; Connection: ANSI flange; Temperature: up to 250 C
+MS-FIT-0256,Northline Industrial 1 in brass Tee Fitting,Pipe Fittings,224.46,268,Size: 1 in; Material: brass; Pressure/rating: 300 psi; Connection: ANSI flange; Temperature: -20 to 120 C
+MS-FIT-0257,Westbridge DN50 EPDM Reducer,Pipe Fittings,1431.75,393,Size: DN50; Material: EPDM; Pressure/rating: 16 bar; Connection: DIN flange; Temperature: 0 to 180 C
+MS-FIT-0258,Westbridge DN80 carbon steel Union,Pipe Fittings,1166.59,271,Size: DN80; Material: carbon steel; Pressure/rating: PN16; Connection: NPT; Temperature: up to 250 C
+MS-FIT-0259,Northline Industrial 1 in ductile iron Flange,Pipe Fittings,904.11,349,Size: 1 in; Material: ductile iron; Pressure/rating: Class 300; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-FLT-0260,DeltaCore 3/4 in PTFE Cartridge Filter,Filtration,189.37,332,Size: 3/4 in; Material: PTFE; Pressure/rating: 300 psi; Connection: socket weld; Temperature: -40 to 200 C
+MS-FLT-0261,Westbridge 1-1/2 in brass Bag Filter,Filtration,61.66,162,Size: 1-1/2 in; Material: brass; Pressure/rating: 16 bar; Connection: socket weld; Temperature: 0 to 180 C
+MS-FLT-0262,DeltaCore 1-1/2 in 304 stainless steel Strainer,Filtration,543.72,242,Size: 1-1/2 in; Material: 304 stainless steel; Pressure/rating: 150 psi; Connection: DIN flange; Temperature: -20 to 120 C
+MS-FLT-0263,Westbridge DN25 brass Filter Housing,Filtration,269.31,253,Size: DN25; Material: brass; Pressure/rating: 150 psi; Connection: socket weld; Temperature: -20 to 120 C
+MS-FLT-0264,Westbridge DN25 carbon steel Cartridge Filter,Filtration,723.19,62,Size: DN25; Material: carbon steel; Pressure/rating: 150 psi; Connection: NPT; Temperature: up to 250 C
+MS-FLT-0265,ApexFlow 1/2 in ductile iron Bag Filter,Filtration,721.36,123,Size: 1/2 in; Material: ductile iron; Pressure/rating: 600 psi; Connection: DIN flange; Temperature: -40 to 200 C
+MS-FLT-0266,Northline Industrial DN25 brass Strainer,Filtration,654.89,257,Size: DN25; Material: brass; Pressure/rating: Class 300; Connection: NPT; Temperature: 0 to 180 C
+MS-FLT-0267,Meridian Select DN80 304 stainless steel Filter Housing,Filtration,1780.82,351,Size: DN80; Material: 304 stainless steel; Pressure/rating: 600 psi; Connection: socket weld; Temperature: -20 to 120 C
+MS-FLT-0268,DeltaCore DN80 PTFE Cartridge Filter,Filtration,579.36,87,Size: DN80; Material: PTFE; Pressure/rating: Class 300; Connection: NPT; Temperature: up to 250 C
+MS-FLT-0269,ApexFlow 1/2 in 304 stainless steel Bag Filter,Filtration,1734.17,402,Size: 1/2 in; Material: 304 stainless steel; Pressure/rating: 10 bar; Connection: DIN flange; Temperature: up to 250 C
+MS-FLT-0270,ApexFlow 3/4 in 316 stainless steel Strainer,Filtration,1350.13,48,Size: 3/4 in; Material: 316 stainless steel; Pressure/rating: Class 150; Connection: DIN flange; Temperature: 0 to 180 C
+MS-FLT-0271,Ironclad Works DN50 NBR Filter Housing,Filtration,1516.15,253,Size: DN50; Material: NBR; Pressure/rating: 300 psi; Connection: NPT; Temperature: -20 to 120 C
+MS-FLT-0272,Westbridge 4 in 304 stainless steel Cartridge Filter,Filtration,1484.54,178,Size: 4 in; Material: 304 stainless steel; Pressure/rating: 300 psi; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-FLT-0273,Ironclad Works DN25 carbon steel Bag Filter,Filtration,484.6,357,Size: DN25; Material: carbon steel; Pressure/rating: Class 300; Connection: BSP; Temperature: -20 to 120 C
+MS-FLT-0274,Ironclad Works DN50 EPDM Strainer,Filtration,438.18,361,Size: DN50; Material: EPDM; Pressure/rating: 150 psi; Connection: socket weld; Temperature: up to 250 C
+MS-FLT-0275,Meridian Select 1 in 304 stainless steel Filter Housing,Filtration,1402.42,16,Size: 1 in; Material: 304 stainless steel; Pressure/rating: 10 bar; Connection: BSP; Temperature: -40 to 200 C
+MS-FLT-0276,Meridian Select 1-1/2 in carbon steel Cartridge Filter,Filtration,1664.3,101,Size: 1-1/2 in; Material: carbon steel; Pressure/rating: 300 psi; Connection: BSP; Temperature: -20 to 120 C
+MS-FLT-0277,ApexFlow 1 in PTFE Bag Filter,Filtration,793.09,140,Size: 1 in; Material: PTFE; Pressure/rating: 16 bar; Connection: NPT; Temperature: -40 to 200 C
+MS-FLT-0278,Westbridge DN25 304 stainless steel Strainer,Filtration,112.56,265,Size: DN25; Material: 304 stainless steel; Pressure/rating: 300 psi; Connection: BSP; Temperature: -20 to 120 C
+MS-FLT-0279,Meridian Select DN25 EPDM Filter Housing,Filtration,629.98,362,Size: DN25; Material: EPDM; Pressure/rating: Class 300; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-SAF-0280,Meridian Select 3/4 in aluminium Safety Glasses,Safety,427.9,252,Size: 3/4 in; Material: aluminium; Pressure/rating: 16 bar; Connection: ANSI flange; Temperature: up to 250 C
+MS-SAF-0281,Ironclad Works 3/4 in ductile iron Chemical Gloves,Safety,1480.15,329,Size: 3/4 in; Material: ductile iron; Pressure/rating: 150 psi; Connection: BSP; Temperature: up to 250 C
+MS-SAF-0282,Northline Industrial 1-1/2 in brass Hard Hat,Safety,924.49,24,Size: 1-1/2 in; Material: brass; Pressure/rating: 16 bar; Connection: ANSI flange; Temperature: up to 250 C
+MS-SAF-0283,Westbridge 3 in carbon steel Respirator,Safety,1674.04,413,Size: 3 in; Material: carbon steel; Pressure/rating: 300 psi; Connection: ANSI flange; Temperature: -20 to 120 C
+MS-SAF-0284,ApexFlow DN80 316 stainless steel Safety Glasses,Safety,1488.15,110,Size: DN80; Material: 316 stainless steel; Pressure/rating: PN16; Connection: ANSI flange; Temperature: -40 to 200 C
+MS-SAF-0285,Westbridge DN25 316 stainless steel Chemical Gloves,Safety,509.58,395,Size: DN25; Material: 316 stainless steel; Pressure/rating: 16 bar; Connection: socket weld; Temperature: up to 250 C
+MS-SAF-0286,Meridian Select DN50 carbon steel Hard Hat,Safety,1815.98,302,Size: DN50; Material: carbon steel; Pressure/rating: PN16; Connection: DIN flange; Temperature: up to 250 C
+MS-SAF-0287,Meridian Select 2 in aluminium Respirator,Safety,411.31,280,Size: 2 in; Material: aluminium; Pressure/rating: Class 300; Connection: NPT; Temperature: -20 to 120 C
+MS-SAF-0288,Ironclad Works 3 in aluminium Safety Glasses,Safety,1796.12,272,Size: 3 in; Material: aluminium; Pressure/rating: 300 psi; Connection: DIN flange; Temperature: -40 to 200 C
+MS-SAF-0289,ApexFlow 3/4 in 304 stainless steel Chemical Gloves,Safety,345.2,5,Size: 3/4 in; Material: 304 stainless steel; Pressure/rating: 600 psi; Connection: DIN flange; Temperature: -40 to 200 C
+MS-SAF-0290,Meridian Select 1-1/2 in ductile iron Hard Hat,Safety,777.01,310,Size: 1-1/2 in; Material: ductile iron; Pressure/rating: Class 300; Connection: socket weld; Temperature: -40 to 200 C
+MS-SAF-0291,ApexFlow 1-1/2 in carbon steel Respirator,Safety,1581.11,120,Size: 1-1/2 in; Material: carbon steel; Pressure/rating: 300 psi; Connection: socket weld; Temperature: 0 to 180 C
+MS-SAF-0292,Meridian Select DN50 304 stainless steel Safety Glasses,Safety,1300.9,146,Size: DN50; Material: 304 stainless steel; Pressure/rating: 10 bar; Connection: socket weld; Temperature: up to 250 C
+MS-SAF-0293,Meridian Select DN25 EPDM Chemical Gloves,Safety,801.85,150,Size: DN25; Material: EPDM; Pressure/rating: 300 psi; Connection: NPT; Temperature: -20 to 120 C
+MS-SAF-0294,ApexFlow 3/4 in NBR Hard Hat,Safety,332.59,377,Size: 3/4 in; Material: NBR; Pressure/rating: 150 psi; Connection: BSP; Temperature: 0 to 180 C
+MS-SAF-0295,Westbridge DN25 carbon steel Respirator,Safety,314.56,56,Size: DN25; Material: carbon steel; Pressure/rating: 300 psi; Connection: BSP; Temperature: up to 250 C
+MS-SAF-0296,ApexFlow DN80 NBR Safety Glasses,Safety,1760.02,188,Size: DN80; Material: NBR; Pressure/rating: 300 psi; Connection: DIN flange; Temperature: up to 250 C
+MS-SAF-0297,Westbridge DN50 carbon steel Chemical Gloves,Safety,1154.99,258,Size: DN50; Material: carbon steel; Pressure/rating: 300 psi; Connection: socket weld; Temperature: 0 to 180 C
+MS-SAF-0298,DeltaCore DN25 NBR Hard Hat,Safety,772.03,344,Size: DN25; Material: NBR; Pressure/rating: Class 300; Connection: ANSI flange; Temperature: -40 to 200 C
+MS-SAF-0299,Westbridge DN50 EPDM Respirator,Safety,1412.87,272,Size: DN50; Material: EPDM; Pressure/rating: 150 psi; Connection: NPT; Temperature: 0 to 180 C
+MS-ELC-0300,Westbridge 4 in PTFE Limit Switch,Electrical,811.81,346,Size: 4 in; Material: PTFE; Pressure/rating: PN16; Connection: socket weld; Temperature: 0 to 180 C
+MS-ELC-0301,Northline Industrial DN80 ductile iron Industrial Cable,Electrical,1292.4,48,Size: DN80; Material: ductile iron; Pressure/rating: 600 psi; Connection: ANSI flange; Temperature: -40 to 200 C
+MS-ELC-0302,ApexFlow DN80 brass Junction Box,Electrical,1264.31,330,Size: DN80; Material: brass; Pressure/rating: 16 bar; Connection: BSP; Temperature: -20 to 120 C
+MS-ELC-0303,Westbridge 4 in PTFE Contactor,Electrical,1358.62,237,Size: 4 in; Material: PTFE; Pressure/rating: 150 psi; Connection: DIN flange; Temperature: -40 to 200 C
+MS-ELC-0304,Northline Industrial 1 in ductile iron Limit Switch,Electrical,400.95,368,Size: 1 in; Material: ductile iron; Pressure/rating: 150 psi; Connection: BSP; Temperature: -20 to 120 C
+MS-ELC-0305,Meridian Select 1-1/2 in PTFE Industrial Cable,Electrical,1339.61,75,Size: 1-1/2 in; Material: PTFE; Pressure/rating: Class 300; Connection: NPT; Temperature: 0 to 180 C
+MS-ELC-0306,DeltaCore DN50 316 stainless steel Junction Box,Electrical,1782.51,360,Size: DN50; Material: 316 stainless steel; Pressure/rating: Class 150; Connection: BSP; Temperature: 0 to 180 C
+MS-ELC-0307,Meridian Select 1/2 in ductile iron Contactor,Electrical,470.09,164,Size: 1/2 in; Material: ductile iron; Pressure/rating: 600 psi; Connection: NPT; Temperature: -40 to 200 C
+MS-ELC-0308,Meridian Select 4 in carbon steel Limit Switch,Electrical,1275.61,394,Size: 4 in; Material: carbon steel; Pressure/rating: 300 psi; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-ELC-0309,Northline Industrial 2 in ductile iron Industrial Cable,Electrical,1435.41,321,Size: 2 in; Material: ductile iron; Pressure/rating: Class 150; Connection: NPT; Temperature: -40 to 200 C
+MS-ELC-0310,DeltaCore 3/4 in ductile iron Junction Box,Electrical,1624.47,284,Size: 3/4 in; Material: ductile iron; Pressure/rating: Class 300; Connection: socket weld; Temperature: -20 to 120 C
+MS-ELC-0311,Westbridge 1 in NBR Contactor,Electrical,1047.08,205,Size: 1 in; Material: NBR; Pressure/rating: 16 bar; Connection: NPT; Temperature: -20 to 120 C
+MS-ELC-0312,ApexFlow DN25 NBR Limit Switch,Electrical,859.9,54,Size: DN25; Material: NBR; Pressure/rating: 600 psi; Connection: BSP; Temperature: 0 to 180 C
+MS-ELC-0313,Westbridge 3 in brass Industrial Cable,Electrical,1264.67,407,Size: 3 in; Material: brass; Pressure/rating: 10 bar; Connection: DIN flange; Temperature: -40 to 200 C
+MS-ELC-0314,Meridian Select 1/2 in brass Junction Box,Electrical,786.87,14,Size: 1/2 in; Material: brass; Pressure/rating: Class 300; Connection: BSP; Temperature: 0 to 180 C
+MS-ELC-0315,ApexFlow 1-1/2 in 316 stainless steel Contactor,Electrical,444.82,24,Size: 1-1/2 in; Material: 316 stainless steel; Pressure/rating: 600 psi; Connection: socket weld; Temperature: -20 to 120 C
+MS-ELC-0316,Northline Industrial 3 in aluminium Limit Switch,Electrical,909.3,331,Size: 3 in; Material: aluminium; Pressure/rating: 150 psi; Connection: BSP; Temperature: 0 to 180 C
+MS-ELC-0317,ApexFlow 4 in brass Industrial Cable,Electrical,556.95,227,Size: 4 in; Material: brass; Pressure/rating: 16 bar; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-ELC-0318,Ironclad Works 4 in 316 stainless steel Junction Box,Electrical,86.34,190,Size: 4 in; Material: 316 stainless steel; Pressure/rating: 150 psi; Connection: ANSI flange; Temperature: -20 to 120 C
+MS-ELC-0319,Ironclad Works 3/4 in aluminium Contactor,Electrical,1777.55,412,Size: 3/4 in; Material: aluminium; Pressure/rating: Class 150; Connection: DIN flange; Temperature: -40 to 200 C
+MS-BRG-0320,Northline Industrial DN80 carbon steel Deep Groove Bearing,Bearings,1396.94,139,Size: DN80; Material: carbon steel; Pressure/rating: Class 300; Connection: BSP; Temperature: up to 250 C
+MS-BRG-0321,DeltaCore DN25 carbon steel Roller Bearing,Bearings,205.49,282,Size: DN25; Material: carbon steel; Pressure/rating: 10 bar; Connection: DIN flange; Temperature: up to 250 C
+MS-BRG-0322,Northline Industrial 1/2 in ductile iron Pillow Block Bearing,Bearings,378.19,329,Size: 1/2 in; Material: ductile iron; Pressure/rating: Class 300; Connection: BSP; Temperature: 0 to 180 C
+MS-BRG-0323,ApexFlow 3/4 in EPDM Deep Groove Bearing,Bearings,987.53,336,Size: 3/4 in; Material: EPDM; Pressure/rating: Class 150; Connection: NPT; Temperature: -40 to 200 C
+MS-BRG-0324,Ironclad Works 3 in EPDM Roller Bearing,Bearings,1389.73,162,Size: 3 in; Material: EPDM; Pressure/rating: Class 300; Connection: socket weld; Temperature: -20 to 120 C
+MS-BRG-0325,Meridian Select DN25 316 stainless steel Pillow Block Bearing,Bearings,1258.2,401,Size: DN25; Material: 316 stainless steel; Pressure/rating: 300 psi; Connection: NPT; Temperature: up to 250 C
+MS-BRG-0326,Meridian Select 1 in PTFE Deep Groove Bearing,Bearings,1407.53,191,Size: 1 in; Material: PTFE; Pressure/rating: Class 150; Connection: socket weld; Temperature: 0 to 180 C
+MS-BRG-0327,Westbridge DN50 EPDM Roller Bearing,Bearings,1250.38,26,Size: DN50; Material: EPDM; Pressure/rating: Class 150; Connection: NPT; Temperature: -40 to 200 C
+MS-BRG-0328,ApexFlow DN80 ductile iron Pillow Block Bearing,Bearings,1672.81,360,Size: DN80; Material: ductile iron; Pressure/rating: Class 150; Connection: socket weld; Temperature: -40 to 200 C
+MS-BRG-0329,Meridian Select DN50 EPDM Deep Groove Bearing,Bearings,485.34,8,Size: DN50; Material: EPDM; Pressure/rating: PN16; Connection: NPT; Temperature: up to 250 C
+MS-BRG-0330,Westbridge 1 in ductile iron Roller Bearing,Bearings,1440.79,326,Size: 1 in; Material: ductile iron; Pressure/rating: PN16; Connection: socket weld; Temperature: up to 250 C
+MS-BRG-0331,Northline Industrial 1-1/2 in ductile iron Pillow Block Bearing,Bearings,518.36,300,Size: 1-1/2 in; Material: ductile iron; Pressure/rating: 600 psi; Connection: ANSI flange; Temperature: -20 to 120 C
+MS-BRG-0332,Meridian Select DN25 NBR Deep Groove Bearing,Bearings,1789.6,228,Size: DN25; Material: NBR; Pressure/rating: 10 bar; Connection: socket weld; Temperature: 0 to 180 C
+MS-BRG-0333,DeltaCore DN25 316 stainless steel Roller Bearing,Bearings,938.41,63,Size: DN25; Material: 316 stainless steel; Pressure/rating: 150 psi; Connection: BSP; Temperature: 0 to 180 C
+MS-BRG-0334,Meridian Select 3/4 in EPDM Pillow Block Bearing,Bearings,1303.43,135,Size: 3/4 in; Material: EPDM; Pressure/rating: Class 150; Connection: DIN flange; Temperature: 0 to 180 C
+MS-BRG-0335,ApexFlow 1-1/2 in EPDM Deep Groove Bearing,Bearings,1800.37,282,Size: 1-1/2 in; Material: EPDM; Pressure/rating: 150 psi; Connection: NPT; Temperature: -20 to 120 C
+MS-BRG-0336,Ironclad Works 1/2 in 304 stainless steel Roller Bearing,Bearings,928.77,307,Size: 1/2 in; Material: 304 stainless steel; Pressure/rating: 16 bar; Connection: socket weld; Temperature: 0 to 180 C
+MS-BRG-0337,ApexFlow DN25 EPDM Pillow Block Bearing,Bearings,908.56,348,Size: DN25; Material: EPDM; Pressure/rating: 16 bar; Connection: DIN flange; Temperature: -20 to 120 C
+MS-BRG-0338,Northline Industrial 4 in NBR Deep Groove Bearing,Bearings,1449.72,415,Size: 4 in; Material: NBR; Pressure/rating: Class 300; Connection: DIN flange; Temperature: -20 to 120 C
+MS-BRG-0339,ApexFlow 3 in 304 stainless steel Roller Bearing,Bearings,1590.9,149,Size: 3 in; Material: 304 stainless steel; Pressure/rating: PN16; Connection: socket weld; Temperature: -20 to 120 C
+MS-SEA-0340,Northline Industrial 2 in PTFE Oil Seal,Seals,522.83,69,Size: 2 in; Material: PTFE; Pressure/rating: Class 300; Connection: NPT; Temperature: up to 250 C
+MS-SEA-0341,ApexFlow 1/2 in PTFE O-Ring Kit,Seals,924.0,239,Size: 1/2 in; Material: PTFE; Pressure/rating: 16 bar; Connection: BSP; Temperature: -20 to 120 C
+MS-SEA-0342,Westbridge DN80 EPDM Gasket Sheet,Seals,1496.86,95,Size: DN80; Material: EPDM; Pressure/rating: Class 300; Connection: BSP; Temperature: -20 to 120 C
+MS-SEA-0343,Westbridge DN25 PTFE Mechanical Seal,Seals,234.37,151,Size: DN25; Material: PTFE; Pressure/rating: Class 300; Connection: socket weld; Temperature: -20 to 120 C
+MS-SEA-0344,Westbridge 1/2 in ductile iron Oil Seal,Seals,1765.9,175,Size: 1/2 in; Material: ductile iron; Pressure/rating: 300 psi; Connection: DIN flange; Temperature: -40 to 200 C
+MS-SEA-0345,Northline Industrial 1 in ductile iron O-Ring Kit,Seals,742.04,29,Size: 1 in; Material: ductile iron; Pressure/rating: Class 150; Connection: NPT; Temperature: -40 to 200 C
+MS-SEA-0346,Ironclad Works DN80 PTFE Gasket Sheet,Seals,1056.89,275,Size: DN80; Material: PTFE; Pressure/rating: 600 psi; Connection: NPT; Temperature: 0 to 180 C
+MS-SEA-0347,DeltaCore 1/2 in carbon steel Mechanical Seal,Seals,586.71,209,Size: 1/2 in; Material: carbon steel; Pressure/rating: Class 150; Connection: socket weld; Temperature: up to 250 C
+MS-SEA-0348,Meridian Select DN50 PTFE Oil Seal,Seals,1410.18,277,Size: DN50; Material: PTFE; Pressure/rating: 10 bar; Connection: NPT; Temperature: -40 to 200 C
+MS-SEA-0349,DeltaCore 2 in 304 stainless steel O-Ring Kit,Seals,1140.16,315,Size: 2 in; Material: 304 stainless steel; Pressure/rating: 10 bar; Connection: ANSI flange; Temperature: -20 to 120 C
+MS-SEA-0350,Westbridge 1/2 in brass Gasket Sheet,Seals,1174.84,253,Size: 1/2 in; Material: brass; Pressure/rating: Class 150; Connection: NPT; Temperature: -40 to 200 C
+MS-SEA-0351,Northline Industrial 4 in brass Mechanical Seal,Seals,1077.06,186,Size: 4 in; Material: brass; Pressure/rating: 300 psi; Connection: DIN flange; Temperature: -20 to 120 C
+MS-SEA-0352,Meridian Select 1 in NBR Oil Seal,Seals,569.79,275,Size: 1 in; Material: NBR; Pressure/rating: 16 bar; Connection: socket weld; Temperature: -20 to 120 C
+MS-SEA-0353,Westbridge 4 in brass O-Ring Kit,Seals,856.11,263,Size: 4 in; Material: brass; Pressure/rating: 16 bar; Connection: BSP; Temperature: up to 250 C
+MS-SEA-0354,Ironclad Works DN25 EPDM Gasket Sheet,Seals,10.7,84,Size: DN25; Material: EPDM; Pressure/rating: 600 psi; Connection: NPT; Temperature: -40 to 200 C
+MS-SEA-0355,DeltaCore 3 in ductile iron Mechanical Seal,Seals,1553.11,196,Size: 3 in; Material: ductile iron; Pressure/rating: Class 300; Connection: NPT; Temperature: 0 to 180 C
+MS-SEA-0356,Westbridge 3 in ductile iron Oil Seal,Seals,90.01,340,Size: 3 in; Material: ductile iron; Pressure/rating: 300 psi; Connection: BSP; Temperature: 0 to 180 C
+MS-SEA-0357,Meridian Select 4 in PTFE O-Ring Kit,Seals,530.17,55,Size: 4 in; Material: PTFE; Pressure/rating: 16 bar; Connection: ANSI flange; Temperature: up to 250 C
+MS-SEA-0358,DeltaCore 3/4 in carbon steel Gasket Sheet,Seals,809.55,354,Size: 3/4 in; Material: carbon steel; Pressure/rating: 150 psi; Connection: NPT; Temperature: -40 to 200 C
+MS-SEA-0359,DeltaCore DN80 NBR Mechanical Seal,Seals,131.8,155,Size: DN80; Material: NBR; Pressure/rating: 600 psi; Connection: BSP; Temperature: -40 to 200 C
+MS-TOO-0360,Ironclad Works 4 in 304 stainless steel Torque Wrench,Tools,340.24,303,Size: 4 in; Material: 304 stainless steel; Pressure/rating: 16 bar; Connection: socket weld; Temperature: -20 to 120 C
+MS-TOO-0361,Westbridge DN80 brass Pipe Wrench,Tools,735.73,280,Size: DN80; Material: brass; Pressure/rating: 10 bar; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-TOO-0362,Westbridge DN80 PTFE Hex Key Set,Tools,452.59,205,Size: DN80; Material: PTFE; Pressure/rating: Class 150; Connection: socket weld; Temperature: -20 to 120 C
+MS-TOO-0363,Ironclad Works 1-1/2 in NBR Cutting Wheel,Tools,41.22,212,Size: 1-1/2 in; Material: NBR; Pressure/rating: Class 300; Connection: socket weld; Temperature: -40 to 200 C
+MS-TOO-0364,Northline Industrial 2 in PTFE Torque Wrench,Tools,346.18,325,Size: 2 in; Material: PTFE; Pressure/rating: PN16; Connection: DIN flange; Temperature: -40 to 200 C
+MS-TOO-0365,DeltaCore DN50 304 stainless steel Pipe Wrench,Tools,106.43,31,Size: DN50; Material: 304 stainless steel; Pressure/rating: PN16; Connection: BSP; Temperature: -40 to 200 C
+MS-TOO-0366,Northline Industrial 3 in 316 stainless steel Hex Key Set,Tools,686.56,26,Size: 3 in; Material: 316 stainless steel; Pressure/rating: 10 bar; Connection: DIN flange; Temperature: up to 250 C
+MS-TOO-0367,Meridian Select 1-1/2 in brass Cutting Wheel,Tools,1820.83,4,Size: 1-1/2 in; Material: brass; Pressure/rating: 10 bar; Connection: DIN flange; Temperature: -20 to 120 C
+MS-TOO-0368,DeltaCore DN25 brass Torque Wrench,Tools,1279.0,379,Size: DN25; Material: brass; Pressure/rating: Class 150; Connection: BSP; Temperature: -20 to 120 C
+MS-TOO-0369,Meridian Select 3 in PTFE Pipe Wrench,Tools,1769.77,144,Size: 3 in; Material: PTFE; Pressure/rating: 150 psi; Connection: BSP; Temperature: -40 to 200 C
+MS-TOO-0370,Westbridge 3 in NBR Hex Key Set,Tools,1320.96,43,Size: 3 in; Material: NBR; Pressure/rating: 300 psi; Connection: DIN flange; Temperature: 0 to 180 C
+MS-TOO-0371,Northline Industrial 2 in carbon steel Cutting Wheel,Tools,916.77,92,Size: 2 in; Material: carbon steel; Pressure/rating: PN16; Connection: DIN flange; Temperature: 0 to 180 C
+MS-TOO-0372,Westbridge DN25 304 stainless steel Torque Wrench,Tools,1583.03,78,Size: DN25; Material: 304 stainless steel; Pressure/rating: 16 bar; Connection: BSP; Temperature: -40 to 200 C
+MS-TOO-0373,Meridian Select 3 in brass Pipe Wrench,Tools,53.96,187,Size: 3 in; Material: brass; Pressure/rating: 600 psi; Connection: ANSI flange; Temperature: 0 to 180 C
+MS-TOO-0374,Meridian Select 2 in brass Hex Key Set,Tools,405.19,59,Size: 2 in; Material: brass; Pressure/rating: 300 psi; Connection: BSP; Temperature: -20 to 120 C
+MS-TOO-0375,Meridian Select 4 in 304 stainless steel Cutting Wheel,Tools,343.97,375,Size: 4 in; Material: 304 stainless steel; Pressure/rating: 300 psi; Connection: DIN flange; Temperature: -20 to 120 C
+MS-TOO-0376,Ironclad Works DN50 EPDM Torque Wrench,Tools,1640.1,290,Size: DN50; Material: EPDM; Pressure/rating: PN16; Connection: ANSI flange; Temperature: up to 250 C
+MS-TOO-0377,ApexFlow DN25 aluminium Pipe Wrench,Tools,98.61,313,Size: DN25; Material: aluminium; Pressure/rating: Class 150; Connection: ANSI flange; Temperature: -20 to 120 C
+MS-TOO-0378,Westbridge 1/2 in 316 stainless steel Hex Key Set,Tools,1472.59,257,Size: 1/2 in; Material: 316 stainless steel; Pressure/rating: 150 psi; Connection: BSP; Temperature: up to 250 C
+MS-TOO-0379,DeltaCore 3 in 316 stainless steel Cutting Wheel,Tools,1693.7,189,Size: 3 in; Material: 316 stainless steel; Pressure/rating: 16 bar; Connection: ANSI flange; Temperature: up to 250 C
+MS-INS-0380,Northline Industrial 1/2 in brass Pressure Gauge,Instrumentation,744.5,271,Size: 1/2 in; Material: brass; Pressure/rating: 16 bar; Connection: DIN flange; Temperature: up to 250 C
+MS-INS-0381,Ironclad Works 1/2 in carbon steel Temperature Sensor,Instrumentation,1295.01,270,Size: 1/2 in; Material: carbon steel; Pressure/rating: 600 psi; Connection: socket weld; Temperature: up to 250 C
+MS-INS-0382,Ironclad Works 1/2 in 316 stainless steel Flow Meter,Instrumentation,242.09,51,Size: 1/2 in; Material: 316 stainless steel; Pressure/rating: Class 150; Connection: NPT; Temperature: up to 250 C
+MS-INS-0383,Northline Industrial DN25 ductile iron Level Switch,Instrumentation,1814.01,107,Size: DN25; Material: ductile iron; Pressure/rating: PN16; Connection: socket weld; Temperature: -40 to 200 C
+MS-INS-0384,Meridian Select DN25 ductile iron Pressure Gauge,Instrumentation,181.63,384,Size: DN25; Material: ductile iron; Pressure/rating: 600 psi; Connection: NPT; Temperature: -40 to 200 C
+MS-INS-0385,ApexFlow DN80 EPDM Temperature Sensor,Instrumentation,205.12,203,Size: DN80; Material: EPDM; Pressure/rating: Class 300; Connection: BSP; Temperature: up to 250 C
+MS-INS-0386,ApexFlow 2 in brass Flow Meter,Instrumentation,494.0,197,Size: 2 in; Material: brass; Pressure/rating: 10 bar; Connection: BSP; Temperature: -20 to 120 C
+MS-INS-0387,Ironclad Works DN80 304 stainless steel Level Switch,Instrumentation,1005.89,30,Size: DN80; Material: 304 stainless steel; Pressure/rating: Class 150; Connection: NPT; Temperature: up to 250 C
+MS-INS-0388,ApexFlow DN50 304 stainless steel Pressure Gauge,Instrumentation,697.31,39,Size: DN50; Material: 304 stainless steel; Pressure/rating: 600 psi; Connection: socket weld; Temperature: up to 250 C
+MS-INS-0389,ApexFlow 1/2 in carbon steel Temperature Sensor,Instrumentation,455.59,72,Size: 1/2 in; Material: carbon steel; Pressure/rating: 300 psi; Connection: BSP; Temperature: up to 250 C
+MS-INS-0390,DeltaCore 3 in brass Flow Meter,Instrumentation,1210.58,304,Size: 3 in; Material: brass; Pressure/rating: PN16; Connection: BSP; Temperature: 0 to 180 C
+MS-INS-0391,Northline Industrial 3 in carbon steel Level Switch,Instrumentation,292.67,196,Size: 3 in; Material: carbon steel; Pressure/rating: 600 psi; Connection: socket weld; Temperature: -40 to 200 C
+MS-INS-0392,ApexFlow 1 in ductile iron Pressure Gauge,Instrumentation,431.18,151,Size: 1 in; Material: ductile iron; Pressure/rating: 16 bar; Connection: socket weld; Temperature: up to 250 C
+MS-INS-0393,Northline Industrial DN50 304 stainless steel Temperature Sensor,Instrumentation,333.38,93,Size: DN50; Material: 304 stainless steel; Pressure/rating: 600 psi; Connection: DIN flange; Temperature: up to 250 C
+MS-INS-0394,Meridian Select 1-1/2 in brass Flow Meter,Instrumentation,1062.56,346,Size: 1-1/2 in; Material: brass; Pressure/rating: 150 psi; Connection: NPT; Temperature: up to 250 C
+MS-INS-0395,Meridian Select 3/4 in aluminium Level Switch,Instrumentation,1665.13,209,Size: 3/4 in; Material: aluminium; Pressure/rating: Class 300; Connection: BSP; Temperature: up to 250 C
+MS-INS-0396,Northline Industrial 2 in EPDM Pressure Gauge,Instrumentation,355.32,182,Size: 2 in; Material: EPDM; Pressure/rating: PN16; Connection: NPT; Temperature: up to 250 C
+MS-INS-0397,Northline Industrial 3/4 in ductile iron Temperature Sensor,Instrumentation,826.94,252,Size: 3/4 in; Material: ductile iron; Pressure/rating: PN16; Connection: socket weld; Temperature: 0 to 180 C
+MS-INS-0398,Ironclad Works DN50 carbon steel Flow Meter,Instrumentation,577.35,329,Size: DN50; Material: carbon steel; Pressure/rating: Class 300; Connection: socket weld; Temperature: 0 to 180 C
+MS-INS-0399,Ironclad Works DN25 NBR Level Switch,Instrumentation,78.5,23,Size: DN25; Material: NBR; Pressure/rating: 10 bar; Connection: socket weld; Temperature: 0 to 180 C

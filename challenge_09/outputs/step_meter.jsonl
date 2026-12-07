@@ -1,0 +1,18 @@
+{"step": 1, "mode": "FINAL", "tokens_used": 1367, "cached_est": 0, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 174, "tool_results_est": 0}
+{"step": 1, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1310, "cached_est": 0, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 383, "tool_results_est": 100}
+{"step": 2, "mode": "FINAL", "tokens_used": 1556, "cached_est": 499, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 383, "tool_results_est": 0}
+{"step": 1, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1227, "cached_est": 0, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 404, "tool_results_est": 158}
+{"step": 1, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1220, "cached_est": 0, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 404, "tool_results_est": 158}
+{"step": 2, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1599, "cached_est": 516, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 539, "tool_results_est": 26}
+{"step": 3, "mode": "FINAL", "tokens_used": 1747, "cached_est": 565, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 539, "tool_results_est": 0}
+{"step": 1, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1328, "cached_est": 0, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 415, "tool_results_est": 157}
+{"step": 2, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1631, "cached_est": 525, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 542, "tool_results_est": 49}
+{"step": 3, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1710, "cached_est": 561, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 677, "tool_results_est": 26}
+{"step": 4, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1581, "cached_est": 532, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 756, "tool_results_est": 157}
+{"step": 1, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1365, "cached_est": 0, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 409, "tool_results_est": 158}
+{"step": 2, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1666, "cached_est": 515, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 544, "tool_results_est": 26}
+{"step": 3, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1868, "cached_est": 564, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 722, "tool_results_est": 48}
+{"step": 4, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1661, "cached_est": 571, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 678, "tool_results_est": 0}
+{"step": 5, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1629, "cached_est": 534, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 653, "tool_results_est": 48}
+{"step": 6, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1536, "cached_est": 520, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 568, "tool_results_est": 0}
+{"step": 7, "mode": "TOOLS", "tool_count": 1, "tokens_used": 1552, "cached_est": 520, "active_tools": 8, "catalog_total": 59, "system_est": 114, "tools_est": 710, "history_est": 568, "tool_results_est": 0}

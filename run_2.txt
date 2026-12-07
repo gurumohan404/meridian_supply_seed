@@ -1,0 +1,20 @@
+﻿## Extracted lines
+
+| Order ID | Customer | Product | Qty | Source |
+|---|---|---|---|---|
+| None ù new quote request | Crestline Utilities (Chris Patel) | 2 in stainless ball valve | 12 | Email 1 |
+| MS-10438 | Summit Food Equipment (Taylor Nguyen) | Not stated | Not stated | Email 2 |
+| MS-10501 | Lakefront Packaging (Riley Carter) | Pressure gauges (2 with cracked lenses); remaining line items referenced but not itemized | 2 damaged; rest unknown | Email 3 |
+| None ù new inquiry, SKU unknown | Northstar Chemical Operations (Casey Bennett) | Transfer pump for glycol, ~30 gpm, 1" connections | Not stated | Email 4 |
+| None ù invoice reference (INV-88214) | Oak Valley Paper Mill (Sam Walker) | Check valves | Not stated | Email 5 |
+
+## Notes and gaps
+
+- **Only one email contains a complete line** (item + quantity): the Crestline Utilities request for 12 ball valves. That is a request for quote, not a confirmed order.
+- **Emails 2, 3, and 5 reference existing records but give no product or quantity.** I don't have access to Meridian's order system, so I can't tell you what lines MS-10438, MS-10501, or INV-88214 contain.
+- **Email 3** mentions "the remaining line item status," implying MS-10501 has more than one line ù the other items are not described.
+- **Email 5** is an invoice dispute, not an order line; the price in question is $184.50 each, but the quantity is not stated in the email.
+- **Email 4** is an open inquiry ù no SKU, no quantity, no order.
+- **Sender domain vs. signature mismatches**, worth verifying before acting: `atlasmech.example` signs as Crestline Utilities; `bluepeakmfg.example` signs as Lakefront Packaging; `crestlineutil.example` signs as Northstar Chemical Operations.
+
+--- model: baidu/ernie-5.5-flash-preview:free | in: 655 tok | out: 1089 tok | latency: 4.87s | est. cost: $0.000000 ---

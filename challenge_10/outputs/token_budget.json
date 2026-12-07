@@ -1,0 +1,12 @@
+{
+  "limit": 40000,
+  "used": 6761,
+  "by_command": {
+    "kill_step": 1146,
+    "resume_step": 1206,
+    "break_cleanup": 1039,
+    "break_refund": 1132,
+    "rep_1": 1119,
+    "rep_2": 1119
+  }
+}

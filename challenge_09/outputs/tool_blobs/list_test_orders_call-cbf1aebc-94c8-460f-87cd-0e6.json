@@ -1,0 +1,1 @@
+{"ok": true, "count": 2, "test_orders": [{"order_id": "MS-TEST-901", "customer_name": "Apex Industries", "sku": "MS-GSK-0090", "qty": 5, "status": "draft", "notes": "Synthetic test order"}, {"order_id": "MS-TEST-902", "customer_name": "Deccan FabWorks", "sku": "MS-VLV-0200", "qty": 2, "status": "draft", "notes": "Synthetic smoke test order"}]}

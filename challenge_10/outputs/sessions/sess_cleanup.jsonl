@@ -1,0 +1,2 @@
+{"ts": "2026-12-07T06:05:20.140501+00:00", "event": "session_start", "resume": false, "prompt": "Clean up the test orders"}
+{"ts": "2026-12-07T06:05:21.709658+00:00", "step": 1, "tool": "cleanup_test_orders", "permission": "ask", "outcome": "Tool 'cleanup_test_orders' requires approval in ask-on-write mode (non-interactive gate)."}

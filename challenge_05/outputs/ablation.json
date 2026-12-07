@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "baseline",
+    "recall_at_5": 0.55,
+    "mrr": 0.2958,
+    "faithfulness": 0.0
+  },
+  {
+    "stage": "hybrid",
+    "recall_at_5": 0.55,
+    "mrr": 0.2758,
+    "faithfulness": 0.0
+  },
+  {
+    "stage": "rerank",
+    "recall_at_5": 0.55,
+    "mrr": 0.2829,
+    "faithfulness": 0.0
+  },
+  {
+    "stage": "rewrite",
+    "recall_at_5": 0.55,
+    "mrr": 0.2829,
+    "faithfulness": null
+  },
+  {
+    "stage": "full",
+    "recall_at_5": 0.55,
+    "mrr": 0.2871,
+    "faithfulness": null
+  }
+]

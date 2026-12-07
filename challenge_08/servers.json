@@ -1,0 +1,31 @@
+{
+  "protocolVersion": "2026-07-28",
+  "servers": [
+    {
+      "name": "meridian_ops",
+      "transport": "inproc",
+      "token_env": "MERIDIAN_WRITE_TOKEN",
+      "token": "tok-write-meridian-2026"
+    },
+    {
+      "name": "srv_catalog_mirror",
+      "transport": "inproc",
+      "token": "tok-write-meridian-2026"
+    },
+    {
+      "name": "srv_orders_archive",
+      "transport": "inproc",
+      "token": "tok-write-meridian-2026"
+    },
+    {
+      "name": "srv_policies_ref",
+      "transport": "inproc",
+      "token": "tok-write-meridian-2026"
+    },
+    {
+      "name": "srv_compliance_check",
+      "transport": "inproc",
+      "token": "tok-write-meridian-2026"
+    }
+  ]
+}

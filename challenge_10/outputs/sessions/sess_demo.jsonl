@@ -1,0 +1,5 @@
+{"ts": "2026-12-07T06:04:48.084878+00:00", "event": "session_start", "resume": false, "prompt": "Check order MS-10422 and SKU MS-VLV-0200 using the delay-apology skill."}
+{"ts": "2026-12-07T06:04:51.478719+00:00", "step": 1, "tool": "get_order", "permission": "allow", "outcome": "{\"ok\": false, \"error\": \"INVALID_ORDER_ID\", \"message\": \"order_id is required.\"}"}
+{"ts": "2026-12-07T06:04:51.479698+00:00", "step": 2, "event": "simulated_kill_sig9", "outcome": "killed_mid_run"}
+{"ts": "2026-12-07T06:04:58.216186+00:00", "event": "session_start", "resume": true, "prompt": "Continue and finish verification."}
+{"ts": "2026-12-07T06:04:59.857533+00:00", "step": 3, "event": "assistant_final", "tokens": 1206, "outcome": ""}

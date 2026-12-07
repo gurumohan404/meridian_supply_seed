@@ -1,0 +1,482 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the standard return window and RMA requirement for stocked items?",
+    "expected_chunk_ids": [
+      "ad763f28f9bc48a8",
+      "4d7d43920fd46059"
+    ],
+    "expected_citations": [
+      "[04_hazardous_goods.md#1]",
+      "[10_backorder_policy.md#1]"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "What restocking fee applies to standard returns or unopened items?",
+    "expected_chunk_ids": [
+      "ad763f28f9bc48a8",
+      "4d7d43920fd46059"
+    ],
+    "expected_citations": [
+      "[04_hazardous_goods.md#1]",
+      "[10_backorder_policy.md#1]"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "Which items are non-returnable under Meridian policy?",
+    "expected_chunk_ids": [
+      "ad763f28f9bc48a8",
+      "4d7d43920fd46059"
+    ],
+    "expected_citations": [
+      "[04_hazardous_goods.md#1]",
+      "[10_backorder_policy.md#1]"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How many days does the legacy return bulletin mention versus the current policy?",
+    "expected_chunk_ids": [
+      "22b9dfe52fe2cec2",
+      "0e17bf8566a3fc38"
+    ],
+    "expected_citations": [
+      "[07_order_changes.md#1]",
+      "[01_returns_and_rma.md#1]"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "Where do the legacy return bulletin and current return policy conflict?",
+    "expected_chunk_ids": [
+      "22b9dfe52fe2cec2",
+      "0e17bf8566a3fc38"
+    ],
+    "expected_citations": [
+      "[07_order_changes.md#1]",
+      "[01_returns_and_rma.md#1]"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "What bulk volume discounts apply across order quantity tiers?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Which bulk pricing revision supersedes earlier bulk pricing rules and on what date?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "How are bulk order discounts calculated for larger unit quantities?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What are the shipping and delivery SLA timelines for standard orders?",
+    "expected_chunk_ids": [
+      "e70793c08288290b",
+      "c06c47a10b20443e"
+    ],
+    "expected_citations": [
+      "[02_warranty.md#1]",
+      "[03_shipping_and_delivery.md#1]"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "How are urgent or expedited orders handled and prioritized?",
+    "expected_chunk_ids": [
+      "c06c47a10b20443e",
+      "2c92d7e134b6fc26"
+    ],
+    "expected_citations": [
+      "[03_shipping_and_delivery.md#1]",
+      "[09_customer_service_sla.md#1]"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "What happens when an order is partially shipped or backordered?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "What is the policy on damaged goods or shipping discrepancies upon arrival?",
+    "expected_chunk_ids": [
+      "c06c47a10b20443e",
+      "22b9dfe52fe2cec2"
+    ],
+    "expected_citations": [
+      "[03_shipping_and_delivery.md#1]",
+      "[07_order_changes.md#1]"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "How is an RMA number requested and what must accompany a return shipment?",
+    "expected_chunk_ids": [
+      "ad763f28f9bc48a8",
+      "4d7d43920fd46059"
+    ],
+    "expected_citations": [
+      "[04_hazardous_goods.md#1]",
+      "[10_backorder_policy.md#1]"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "What credit or refund method is issued after a return is inspected?",
+    "expected_chunk_ids": [
+      "22b9dfe52fe2cec2",
+      "0e17bf8566a3fc38"
+    ],
+    "expected_citations": [
+      "[07_order_changes.md#1]",
+      "[01_returns_and_rma.md#1]"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "What are the rules for special-order or custom-cut items?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "Which policy document has the newest effective date for bulk pricing?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "What are the exact numbers in the bulk discount table?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What are the exact SLA or tier numbers in the shipping or order policy table?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "How do the two policy documents disagree on return windows or pricing terms?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "What details or catalog entry exist for SKU MS-VLV-0200?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q21",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q22",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q23",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q24",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q25",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q26",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q27",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q28",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q29",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q30",
+    "question": "In catalog.csv under 'SKU Table', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "b3ba2827d8a77ea4",
+      "f4a799c4ad534563"
+    ],
+    "expected_citations": [
+      "[12_packaging_and_receiving.md#1]",
+      "[05_bulk_pricing.md#3]"
+    ]
+  },
+  {
+    "id": "q31",
+    "question": "In 01_returns_and_rma.md under 'Returns and RMA Policy', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "ad763f28f9bc48a8",
+      "4d7d43920fd46059"
+    ],
+    "expected_citations": [
+      "[04_hazardous_goods.md#1]",
+      "[10_backorder_policy.md#1]"
+    ]
+  },
+  {
+    "id": "q32",
+    "question": "In 02_warranty.md under 'Product Warranty', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q33",
+    "question": "In 03_shipping_and_delivery.md under 'Shipping and Delivery', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q34",
+    "question": "In 04_hazardous_goods.md under 'Hazardous and Regulated Goods', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q35",
+    "question": "In 05_bulk_pricing.md under 'Bulk and Volume Pricing', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q36",
+    "question": "In 05_bulk_pricing.md under 'Bulk and Volume Pricing', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q37",
+    "question": "In 05_bulk_pricing.md under 'Bulk and Volume Pricing', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q38",
+    "question": "In 06_credit_terms.md under 'Credit Terms and Payment', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q39",
+    "question": "In 06_credit_terms.md under 'Credit Terms and Payment', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  },
+  {
+    "id": "q40",
+    "question": "In 06_credit_terms.md under 'Credit Terms and Payment', what policy rule or detail is specified?",
+    "expected_chunk_ids": [
+      "476a68157f4437cd",
+      "82312cd51f523424"
+    ],
+    "expected_citations": [
+      "[13_bulk_pricing_revision.md#1]",
+      "[13_bulk_pricing_revision.md#2]"
+    ]
+  }
+]

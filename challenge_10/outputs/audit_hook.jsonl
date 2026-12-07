@@ -1,0 +1,10 @@
+{"ts": "2026-12-07T06:04:51.474867+00:00", "hook": "pre_tool", "tool": "get_order", "args": {}}
+{"ts": "2026-12-07T06:04:51.477515+00:00", "hook": "post_tool", "tool": "get_order", "result_bytes": 78}
+{"ts": "2026-12-07T06:04:51.481678+00:00", "hook": "on_stop_verify", "order_verified": true, "verify_detail": "Order 'MS-10422' exists=True.", "checks_ran": ["get_order"], "self_verified": true}
+{"ts": "2026-12-07T06:04:59.873197+00:00", "hook": "on_stop_verify", "order_verified": true, "verify_detail": "Order 'MS-10422' exists=True.", "checks_ran": [], "self_verified": false}
+{"ts": "2026-12-07T06:05:21.701405+00:00", "hook": "pre_tool", "tool": "cleanup_test_orders", "args": {}}
+{"ts": "2026-12-07T06:05:21.707981+00:00", "hook": "post_tool", "tool": "cleanup_test_orders", "result_bytes": 137}
+{"ts": "2026-12-07T06:05:21.712433+00:00", "hook": "on_stop_verify", "order_verified": true, "verify_detail": "Order 'MS-10422' exists=True.", "checks_ran": [], "self_verified": false}
+{"ts": "2026-12-07T06:05:38.714583+00:00", "hook": "on_stop_verify", "order_verified": true, "verify_detail": "Order 'MS-10422' exists=True.", "checks_ran": [], "self_verified": false}
+{"ts": "2026-12-07T06:05:46.104554+00:00", "hook": "on_stop_verify", "order_verified": true, "verify_detail": "Order 'MS-10422' exists=True.", "checks_ran": [], "self_verified": false}
+{"ts": "2026-12-07T06:05:54.740505+00:00", "hook": "on_stop_verify", "order_verified": true, "verify_detail": "Order 'MS-10422' exists=True.", "checks_ran": [], "self_verified": false}

@@ -1,0 +1,16 @@
+{"tool": "get_order", "args": {"order_id": "MS-10422"}, "ok": true}
+{"tool": "get_order", "args": {"order_id": "MS-99999"}, "ok": false}
+{"tool": "calculate", "args": {"expression": "12% off 340 * 1875"}, "ok": true}
+{"tool": "calculate", "args": {"expression": "12% off 340 * 1875"}, "ok": true}
+{"tool": "check_stock", "args": {"sku": "MS-VLV-0200"}, "ok": true}
+{"tool": "search_policies", "args": {"query": "return window"}, "ok": true}
+{"tool": "check_stock", "args": {"sku": "MS-VLV-0200"}, "ok": true}
+{"tool": "search_policies", "args": {"query": "return window"}, "ok": true}
+{"tool": "list_customer_orders", "args": {"customer_name": "Apex Industries", "min_days_delayed": 6}, "ok": true}
+{"tool": "check_stock", "args": {"sku": "MS-PMP-0410"}, "ok": true}
+{"tool": "check_stock", "args": {"sku": "MS-VLV-0200"}, "ok": true}
+{"tool": "search_policies", "args": {"query": "apology delayed order policy clause"}, "ok": true}
+{"tool": "search_policies", "args": {"query": "apology for delayed order policy"}, "ok": true}
+{"tool": "search_policies", "args": {"query": "delayed order apology policy"}, "ok": true}
+{"tool": "check_stock", "args": {"sku": "MS-VLV-0200"}, "ok": true}
+{"tool": "calculate", "args": {"expression": "12% off 340 * 1875"}, "ok": true}

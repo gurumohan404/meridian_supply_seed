@@ -1,0 +1,11 @@
+order_id,sku,catalog_unit_price,order_line_unit_price,quantity,issue
+MS-10429,MS-FIT-0253,1606.27,1686.58,1045.68,Order line unit price differs from catalog list price
+MS-10461,MS-INS-0390,1210.58,1162.16,1568.92,Order line unit price differs from catalog list price
+MS-10490,MS-SEA-0349,1140.16,1197.17,897.88,Order line unit price differs from catalog list price
+MS-10526,MS-BRG-0321,205.49,205.49,369.88,Order line unit price differs from catalog list price
+MS-10579,MS-FIT-0242,1489.99,1430.39,786.71,Order line unit price differs from catalog list price
+MS-10625,MS-INS-0390,1210.58,1210.58,1719.02,Order line unit price differs from catalog list price
+MS-10688,MS-VLV-0207,474.8,474.8,322.86,Order line unit price differs from catalog list price
+MS-10741,MS-TOO-0364,346.18,346.18,553.89,Order line unit price differs from catalog list price
+MS-10824,MS-FLT-0278,112.56,110.31,88.25,Order line unit price differs from catalog list price
+MS-10899,MS-BRG-0329,485.34,465.93,698.89,Order line unit price differs from catalog list price

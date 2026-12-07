@@ -1,0 +1,10 @@
+﻿| Order ID | Customer | Product | Quantity |
+|---|---|---|---|
+| Not provided | Crestline Utilities | 2 in stainless ball valve | 12 |
+| MS-10501 | Lakefront Packaging | Pressure gauges | 2 |
+
+Notes:
+- For MS-10501, the quantity shown is the number reported damaged; the full ordered quantity is not stated.
+- No extractable order line was found in the MS-10438 status email, the transfer-pump recommendation request, or the INV-88214 invoice-price question.
+
+--- model: baidu/ernie-5.5-flash-preview:free | in: 655 tok | out: 3435 tok | latency: 15.64s | est. cost: $0.000000 ---
